@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="230" viewBox="0 0 1160 230">
+  <defs>
+    <style>
+      .titulo { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 21px; font-weight: bold; fill: #0b3d6b; }
+      .sub { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #475569; }
+      .caixa { fill: #f0f7ff; stroke: #0b5cad; stroke-width: 2.5; }
+      .seta { stroke: #0b5cad; stroke-width: 3; fill: none; }
+      .ponta { fill: #0b5cad; }
+    </style>
+  </defs>
+
+  <!-- Desenvolvedor -->
+  <rect class="caixa" x="10" y="45" width="235" height="125" rx="12"/>
+  <text class="titulo" x="127.5" y="95" text-anchor="middle">Desenvolvedor</text>
+  <text class="sub" x="127.5" y="122" text-anchor="middle">VS Code · Python · Docker</text>
+
+  <!-- Seta 1 -->
+  <line class="seta" x1="255" y1="107" x2="295" y2="107"/>
+  <polygon class="ponta" points="295,99 311,107 295,115"/>
+
+  <!-- GitHub -->
+  <rect class="caixa" x="315" y="45" width="235" height="125" rx="12"/>
+  <text class="titulo" x="432.5" y="95" text-anchor="middle">GitHub</text>
+  <text class="sub" x="432.5" y="122" text-anchor="middle">Fork + repositório</text>
+
+  <!-- Seta 2 -->
+  <line class="seta" x1="560" y1="107" x2="600" y2="107"/>
+  <polygon class="ponta" points="600,99 616,107 600,115"/>
+
+  <!-- Azure DevOps -->
+  <rect class="caixa" x="620" y="45" width="235" height="125" rx="12"/>
+  <text class="titulo" x="737.5" y="90" text-anchor="middle">Azure DevOps</text>
+  <text class="sub" x="737.5" y="116" text-anchor="middle">Projeto</text>
+  <text class="sub" x="737.5" y="134" text-anchor="middle">Unyleya_Projeto_DevOps</text>
+
+  <!-- Seta 3 -->
+  <line class="seta" x1="865" y1="107" x2="905" y2="107"/>
+  <polygon class="ponta" points="905,99 921,107 905,115"/>
+
+  <!-- Azure Repos -->
+  <rect class="caixa" x="925" y="45" width="225" height="125" rx="12"/>
+  <text class="titulo" x="1037.5" y="95" text-anchor="middle">Azure Repos</text>
+  <text class="sub" x="1037.5" y="122" text-anchor="middle">Repositório integrado</text>
+</svg>

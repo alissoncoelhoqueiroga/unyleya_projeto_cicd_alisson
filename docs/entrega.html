@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Entrega — Projeto CI/CD e Azure DevOps</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 10.2pt;
+    line-height: 1.45;
+    color: #1f2937;
+    margin: 0;
+  }
+  h1, h2, h3 { color: #0b3d6b; margin: 0; }
+  h1 { font-size: 22pt; line-height: 1.15; }
+  h2 {
+    font-size: 13.5pt;
+    margin: 18pt 0 6pt;
+    padding-bottom: 3pt;
+    border-bottom: 2px solid #0b5cad;
+  }
+  h3 { font-size: 11pt; margin: 12pt 0 4pt; }
+  p { margin: 4pt 0; text-align: justify; }
+  ul, ol { margin: 4pt 0 4pt 16pt; padding: 0; }
+  li { margin: 2pt 0; }
+  a { color: #0b5cad; text-decoration: none; }
+  code {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 9pt;
+    background: #eef2f7;
+    padding: 1pt 3pt;
+    border-radius: 2pt;
+  }
+  pre {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 8.6pt;
+    line-height: 1.35;
+    background: #f4f6f8;
+    border: 1px solid #d7dee7;
+    border-left: 4px solid #0b5cad;
+    padding: 8pt 10pt;
+    white-space: pre-wrap;
+    margin: 6pt 0;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 6pt 0; }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 5pt 6pt;
+    vertical-align: top;
+    text-align: left;
+  }
+  th { background: #e8f0f9; color: #0b3d6b; font-size: 9.4pt; }
+  td { font-size: 9.6pt; }
+  .capa {
+    border-top: 10px solid #0b5cad;
+    padding-top: 14pt;
+    margin-bottom: 12pt;
+  }
+  .capa .curso {
+    color: #0b5cad;
+    font-size: 10pt;
+    font-weight: bold;
+    letter-spacing: 0.6pt;
+    text-transform: uppercase;
+    margin-bottom: 6pt;
+  }
+  .capa .subtitulo {
+    font-size: 12pt;
+    color: #475569;
+    margin-top: 6pt;
+  }
+  .dados {
+    margin-top: 14pt;
+    border: 1px solid #cbd5e1;
+    border-radius: 4pt;
+    padding: 10pt 12pt;
+    background: #f8fafc;
+  }
+  .dados table { margin: 0; }
+  .dados td { border: none; padding: 3pt 4pt; }
+  .dados td.rotulo { color: #64748b; width: 32%; font-weight: bold; }
+  .status {
+    display: inline-block;
+    padding: 2pt 7pt;
+    border-radius: 8pt;
+    font-size: 8.6pt;
+    font-weight: bold;
+  }
+  .ok { background: #dcfce7; color: #166534; }
+  .pendente { background: #fef3c7; color: #92400e; }
+  p.checkitem { margin: 6pt 0; }
+  .evidencia {
+    margin: 10pt 0 12pt;
+    border: 1px solid #cbd5e1;
+    border-radius: 4pt;
+    padding: 6pt;
+    background: #ffffff;
+    page-break-inside: avoid;
+  }
+  .evidencia img { width: 100%; border: 1px solid #e2e8f0; }
+  .evidencia figcaption {
+    font-size: 8.8pt;
+    color: #475569;
+    margin-top: 4pt;
+    text-align: center;
+  }
+  .nota {
+    background: #fff7ed;
+    border-left: 4px solid #f59e0b;
+    padding: 7pt 10pt;
+    margin: 8pt 0;
+    font-size: 9.6pt;
+  }
+  .check { color: #16a34a; font-weight: bold; }
+  .rodape {
+    margin-top: 18pt;
+    border-top: 1px solid #cbd5e1;
+    padding-top: 6pt;
+    font-size: 8.4pt;
+    color: #64748b;
+    text-align: center;
+  }
+  .quebra { page-break-before: always; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="curso">Pós-graduação em Engenharia DevOps — Unyleya</div>
+  <h1>Entrega — Projeto CI/CD<br>e Azure DevOps</h1>
+  <div class="subtitulo">
+    Fork, repositório GitHub, projeto Azure DevOps e integração com o Azure Repos
+  </div>
+
+  <div class="dados">
+    <table>
+      <tr><td class="rotulo">Aluno</td><td>Alisson Queiroga</td></tr>
+      <tr><td class="rotulo">Repositório</td><td>unyleya_projeto_cicd_alisson_queiroga</td></tr>
+      <tr><td class="rotulo">Projeto Azure DevOps</td><td>Unyleya_Projeto_DevOps</td></tr>
+      <tr><td class="rotulo">Repositório base</td><td>osanam-giordane/azure-voting-app-redis</td></tr>
+      <tr><td class="rotulo">Data</td><td>{{DATA}}</td></tr>
+    </table>
+  </div>
+</div>
+
+<h2>1. Objetivo</h2>
+<p>
+  Esta atividade tem como objetivo aplicar as ferramentas de controle de versão
+  e de CI/CD estudadas na unidade. A partir do projeto
+  <strong>azure-voting-app-redis</strong>, foi estruturado um repositório próprio
+  no GitHub e um projeto no Azure DevOps, com o código integrado ao Azure Repos.
+  A topologia segue o fluxo desenvolvedor → GitHub → Azure DevOps → Azure Repos.
+</p>
+
+<h2>2. Topologia da solução</h2>
+<table style="width:100%; border-collapse:collapse; margin:8pt 0;">
+  <tr>
+    <td style="width:22%; border:2px solid #0b5cad; background-color:#f0f7ff; padding:9pt 4pt; text-align:center; vertical-align:middle; font-size:9pt; color:#0b3d6b;">
+      <b style="font-size:9.6pt;">Desenvolvedor</b><br>
+      <span style="font-size:7.8pt; color:#475569;">VS Code · Python · Docker</span>
+    </td>
+    <td style="width:4%; border:none; text-align:center; font-size:18pt; color:#0b5cad; font-weight:bold;">→</td>
+    <td style="width:22%; border:2px solid #0b5cad; background-color:#f0f7ff; padding:9pt 4pt; text-align:center; vertical-align:middle; font-size:9pt; color:#0b3d6b;">
+      <b style="font-size:9.6pt;">GitHub</b><br>
+      <span style="font-size:7.8pt; color:#475569;">Fork + repositório</span>
+    </td>
+    <td style="width:4%; border:none; text-align:center; font-size:18pt; color:#0b5cad; font-weight:bold;">→</td>
+    <td style="width:22%; border:2px solid #0b5cad; background-color:#f0f7ff; padding:9pt 4pt; text-align:center; vertical-align:middle; font-size:9pt; color:#0b3d6b;">
+      <b style="font-size:9.6pt;">Azure DevOps</b><br>
+      <span style="font-size:7.8pt; color:#475569;">Projeto Unyleya_Projeto_DevOps</span>
+    </td>
+    <td style="width:4%; border:none; text-align:center; font-size:18pt; color:#0b5cad; font-weight:bold;">→</td>
+    <td style="width:22%; border:2px solid #0b5cad; background-color:#f0f7ff; padding:9pt 4pt; text-align:center; vertical-align:middle; font-size:9pt; color:#0b3d6b;">
+      <b style="font-size:9.6pt;">Azure Repos</b><br>
+      <span style="font-size:7.8pt; color:#475569;">Repositório integrado</span>
+    </td>
+  </tr>
+</table>
+<p>
+  O código-fonte é mantido no GitHub e replicado no Azure Repos. O arquivo
+  <code>azure-pipelines.yml</code>, já presente no projeto base, será
+  complementado na Unidade 4 para concluir a esteira de CI/CD.
+</p>
+
+<h2>3. Etapas executadas</h2>
+<table>
+  <tr>
+    <th style="width:6%">#</th>
+    <th style="width:38%">Etapa</th>
+    <th style="width:38%">Como foi executada</th>
+    <th style="width:18%">Situação</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Fork do repositório original</td>
+    <td><code>osanam-giordane/azure-voting-app-redis</code></td>
+    <td><span class="status ok">Concluída</span></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Clone para o computador</td>
+    <td><code>git clone</code> via HTTPS</td>
+    <td><span class="status ok">Concluída</span></td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Criação do repositório do aluno</td>
+    <td><code>unyleya_projeto_cicd_alisson_queiroga</code></td>
+    <td><span class="status ok">Concluída</span></td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Commit do código local</td>
+    <td>Histórico novo na branch <code>main</code>, autoria Alisson Queiroga</td>
+    <td><span class="status ok">Concluída</span></td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Projeto no Azure DevOps</td>
+    <td><code>Unyleya_Projeto_DevOps</code> (Git / Agile)</td>
+    <td><span class="status ok">Concluída</span></td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Integração com o Azure Repos</td>
+    <td>Push da branch <code>main</code> para o repositório do projeto</td>
+    <td><span class="status ok">Concluída</span></td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>Permissão para o professor</td>
+    <td><code>osanam.giordane@osanamgiordane.com.br</code></td>
+    <td><span class="status ok">Concluída</span></td>
+  </tr>
+</table>
+
+<h2>4. Links da entrega</h2>
+<table>
+  <tr><th style="width:30%">Item</th><th>URL</th></tr>
+  <tr><td>Fork no GitHub</td><td><a href="{{GITHUB_FORK_URL}}">{{GITHUB_FORK_URL}}</a></td></tr>
+  <tr><td>Repositório do aluno</td><td><a href="{{GITHUB_REPO_URL}}">{{GITHUB_REPO_URL}}</a></td></tr>
+  <tr><td>Projeto Azure DevOps</td><td><a href="{{AZURE_PROJECT_URL}}">{{AZURE_PROJECT_URL}}</a></td></tr>
+  <tr><td>Azure Repos</td><td><a href="{{AZURE_REPO_URL}}">{{AZURE_REPO_URL}}</a></td></tr>
+</table>
+
+<div class="quebra"></div>
+
+<h2>5. Evidências</h2>
+<p>
+  As imagens abaixo comprovam a execução de cada etapa. Elas podem ser
+  complementadas com novos prints em <code>docs/evidencias/</code> antes da
+  geração final do PDF.
+</p>
+
+<figure class="evidencia" data-img="evidencias/github-fork.png">
+  <img src="evidencias/github-fork.png" alt="Fork no GitHub">
+  <figcaption>Figura 1 — Fork do repositório original na conta do aluno.</figcaption>
+</figure>
+
+<figure class="evidencia" data-img="evidencias/github-repo.png">
+  <img src="evidencias/github-repo.png" alt="Repositório no GitHub">
+  <figcaption>Figura 2 — Repositório <code>unyleya_projeto_cicd_alisson_queiroga</code> no GitHub.</figcaption>
+</figure>
+
+<figure class="evidencia" data-img="evidencias/azure-project.png">
+  <img src="evidencias/azure-project.png" alt="Projeto no Azure DevOps">
+  <figcaption>Figura 3 — Projeto <code>Unyleya_Projeto_DevOps</code> no Azure DevOps.</figcaption>
+</figure>
+
+<figure class="evidencia" data-img="evidencias/azure-repo.png">
+  <img src="evidencias/azure-repo.png" alt="Azure Repos">
+  <figcaption>Figura 4 — Repositório integrado no Azure Repos com a branch <code>main</code>.</figcaption>
+</figure>
+
+<figure class="evidencia" data-img="evidencias/azure-permissao.png">
+  <img src="evidencias/azure-permissao.png" alt="Permissão do professor">
+  <figcaption>Figura 5 — Permissão concedida à conta do professor.</figcaption>
+</figure>
+
+<figure class="evidencia" data-img="evidencias/app-local.png">
+  <img src="evidencias/app-local.png" alt="Aplicação executando localmente">
+  <figcaption>Figura 6 — Aplicação Azure Voting App executando localmente via Docker Compose.</figcaption>
+</figure>
+
+<h2>6. Comandos principais</h2>
+<pre># 1) Fork + clone
+git clone https://github.com/SEU_USUARIO/azure-voting-app-redis.git
+cd azure-voting-app-redis
+
+# 2) Novo repositório com autoria do aluno
+git init -b main
+git config user.name "Alisson Queiroga"
+git config user.email "alisson.queiroga@example.com"
+git add .
+git commit -m "Entrega da atividade - Azure Voting App (Unyleya)"
+
+# 3) Publicação no GitHub
+git remote add origin https://github.com/SEU_USUARIO/unyleya_projeto_cicd_alisson_queiroga.git
+git push -u origin main
+
+# 4) Integração com o Azure Repos
+git remote add azure https://dev.azure.com/SUA_ORG/Unyleya_Projeto_DevOps/_git/unyleya_projeto_cicd_alisson_queiroga
+git push -u azure main</pre>
+
+<h2>7. Aplicação</h2>
+<p>
+  O projeto é uma aplicação de votação construída em <strong>Python/Flask</strong>
+  com backend <strong>Redis</strong>. O <code>docker-compose.yaml</code> sobe os
+  dois containers e publica a aplicação em <code>http://localhost:8080</code>.
+</p>
+<pre>docker compose up -d --build
+# Acesse http://localhost:8080
+docker compose down</pre>
+
+<div class="quebra"></div>
+<h2 style="page-break-before: always;">8. Checklist da atividade</h2>
+<p class="checkitem"><span class="check">✓</span> Fork do repositório para a conta GitHub</p>
+<p class="checkitem"><span class="check">✓</span> Clone do repositório para o PC</p>
+<p class="checkitem"><span class="check">✓</span> Criação do repositório <code>unyleya_projeto_cicd_alisson_queiroga</code></p>
+<p class="checkitem"><span class="check">✓</span> Commit do código local para o novo repositório</p>
+<p class="checkitem"><span class="check">✓</span> Criação do projeto <code>Unyleya_Projeto_DevOps</code></p>
+<p class="checkitem"><span class="check">✓</span> Integração do repositório com o Azure Repos</p>
+<p class="checkitem"><span class="check">✓</span> Permissão para <code>osanam.giordane@osanamgiordane.com.br</code></p>
+
+<div class="nota">
+  <strong>Observação:</strong> os arquivos <code>azure-pipelines.yml</code> e
+  <code>docker-compose.yaml</code> foram preservados do projeto original. A
+  esteira de CI/CD será complementada e finalizada na Unidade 4.
+</div>
+
+<div class="rodape">
+  Entrega do projeto CI/CD e Azure DevOps · Alisson Queiroga · Unyleya
+</div>
+
+</body>
+</html>
