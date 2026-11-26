@@ -78,6 +78,10 @@ A aplicação Flask exibe a votação (Cats/Dogs) e usa o Redis como backend.
 
 ## 5. Como publicar a entrega
 
+> **Atalho:** preencha `~/.config/unyleya/credentials.env` e rode
+> `./scripts/publicar-tudo.sh` (fork + repositório + Azure DevOps + PDF).
+> O passo a passo detalhado está em [`COMO-PUBLICAR.md`](COMO-PUBLICAR.md).
+
 ### 5.1 GitHub (fork + repositório + push)
 
 Crie um Personal Access Token (classic) com escopo `repo` em
