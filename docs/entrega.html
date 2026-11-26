@@ -314,6 +314,11 @@ git push -u azure main</pre>
 # Acesse http://localhost:8080
 docker compose down</pre>
 
+<h3>Validação local executada</h3>
+<pre>$ docker compose up -d --build
+$ curl -s -o /dev/null -w "HTTP %{http_code}\n" http://localhost:8080/
+HTTP 200</pre>
+
 <div class="quebra"></div>
 <h2 style="page-break-before: always;">8. Checklist da atividade</h2>
 <p class="checkitem"><span class="check">✓</span> Fork do repositório para a conta GitHub</p>
