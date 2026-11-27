@@ -47,7 +47,7 @@ chmod 600 ~/.config/unyleya/credentials.env
 ## 3. Executar a publicação
 
 ```bash
-cd ~/Documentos/unyleya/unyleya_projeto_cicd_alisson_queiroga
+cd ~/Documentos/unyleya/atividade-cicd-azure-devops/projeto
 ./scripts/publicar-tudo.sh
 ```
 

@@ -11,6 +11,8 @@
 >
 > **Retomando em outra máquina?** Leia [`CONTEXTO.md`](CONTEXTO.md) e use o
 > prompt de [`PROMPT-OUTRA-MAQUINA.md`](PROMPT-OUTRA-MAQUINA.md).
+>
+> **Estrutura:** o projeto está em `atividade-cicd-azure-devops/projeto/`.
 
 ## 1. Objetivo da atividade
 
@@ -45,7 +47,7 @@ Azure Repos (repositório integrado)
 ## 3. Estrutura do repositório
 
 ```
-unyleya_projeto_cicd_alisson_queiroga/
+atividade-cicd-azure-devops/projeto/
 ├── azure-vote/                     # aplicação Flask (front-end)
 │   ├── azure-vote/main.py
 │   ├── azure-vote/config_file.cfg
@@ -58,13 +60,19 @@ unyleya_projeto_cicd_alisson_queiroga/
 ├── docs/
 │   ├── COMANDOS.md                 # comandos Git/Azure utilizados
 │   ├── entrega.html                # relatório usado para gerar o PDF
-│   ├── links.env                   # URLs reais (gerado pelos scripts)
+│   ├── entrega-alisson-queiroga.pdf
+│   ├── links.env.example           # modelo das URLs
 │   └── evidencias/                 # prints da entrega
 ├── scripts/
+│   ├── publicar-tudo.sh            # executa todo o fluxo de publicação
 │   ├── publicar-github.sh          # fork + repo + push no GitHub
 │   ├── configurar-azure-devops.sh  # projeto + repo + permissão no Azure DevOps
-│   └── gerar-pdf.sh                # gera o PDF final da entrega
-└── README-ENTREGA.md               # este arquivo
+│   ├── gerar-pdf.sh                # gera o PDF final da entrega
+│   └── verificar-ambiente.sh       # checa pré-requisitos na nova máquina
+├── README-ENTREGA.md               # este arquivo
+├── CONTEXTO.md                     # contexto de retomada
+├── COMO-PUBLICAR.md                # passo a passo de publicação
+└── PROMPT-OUTRA-MAQUINA.md         # prompt para outro agente
 ```
 
 ## 4. Como rodar a aplicação localmente

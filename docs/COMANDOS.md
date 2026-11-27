@@ -2,6 +2,10 @@
 
 Aluno: **Alisson Queiroga**
 
+> **Estrutura atual:** o projeto desta entrega está em
+> `atividade-cicd-azure-devops/projeto/`. Os comandos de clone abaixo são o
+> registro do passo original.
+
 Este arquivo registra os comandos Git e Azure DevOps da atividade, na ordem em
 que foram executados.
 
@@ -86,7 +90,7 @@ curl -u ":$AZURE_DEVOPS_PAT" \
 ## 5. Integração do repositório com o Azure Repos
 
 ```bash
-cd ~/Documentos/unyleya/unyleya_projeto_cicd_alisson_queiroga
+cd ~/Documentos/unyleya/atividade-cicd-azure-devops/projeto
 
 git remote add azure \
   "https://dev.azure.com/SUA_ORG/Unyleya_Projeto_DevOps/_git/unyleya_projeto_cicd_alisson_queiroga"

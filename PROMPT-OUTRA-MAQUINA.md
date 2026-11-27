@@ -1,7 +1,7 @@
 # Prompt para retomar em outra máquina
 
 Copie o bloco abaixo e cole no agente de outra máquina (OpenCode, Claude Code,
-Codex etc.). Antes, copie a pasta `unyleya_projeto_cicd_alisson_queiroga/` ou o
+Codex etc.). Antes, copie a pasta `atividade-cicd-azure-devops/` ou o
 ZIP para essa máquina.
 
 ---
@@ -10,7 +10,7 @@ ZIP para essa máquina.
 Estou retomando a entrega da atividade de CI/CD e Azure DevOps da Unyleya.
 O aluno é Alisson Queiroga.
 
-A pasta do projeto é `unyleya_projeto_cicd_alisson_queiroga/`. Leia primeiro:
+A pasta do projeto é `atividade-cicd-azure-devops/projeto/`. Leia primeiro:
 - CONTEXTO.md
 - COMO-PUBLICAR.md
 - README-ENTREGA.md
