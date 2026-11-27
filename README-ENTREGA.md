@@ -8,6 +8,9 @@
 > Este documento descreve exatamente o que foi executado nesta atividade e
 > como reproduzir/publicar a entrega. Os links reais são gravados em
 > `docs/links.env` pelos scripts de publicação.
+>
+> **Retomando em outra máquina?** Leia [`CONTEXTO.md`](CONTEXTO.md) e use o
+> prompt de [`PROMPT-OUTRA-MAQUINA.md`](PROMPT-OUTRA-MAQUINA.md).
 
 ## 1. Objetivo da atividade
 
