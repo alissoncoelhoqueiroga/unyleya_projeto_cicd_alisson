@@ -34,7 +34,7 @@ fi
 export GITHUB_FORK_URL="${GITHUB_FORK_URL:-https://github.com/SEU_USUARIO/azure-voting-app-redis}"
 export GITHUB_REPO_URL="${GITHUB_REPO_URL:-https://github.com/SEU_USUARIO/unyleya_projeto_cicd_alisson_queiroga}"
 export AZURE_PROJECT_URL="${AZURE_PROJECT_URL:-https://dev.azure.com/SUA_ORG/Unyleya_Projeto_DevOps}"
-export AZURE_REPO_URL="${AZURE_REPO_URL:-https://dev.azure.com/SUA_ORG/Unyleya_Projeto_DevOps/_git/unyleya_projeto_cicd_alisson_queiroga}"
+export AZURE_REPO_URL="${AZURE_REPO_URL:-https://dev.azure.com/SUA_ORG/Unyleya_Projeto_DevOps/_git/unyleya_projeto_cicd_alisson}"
 export DATA="${DATA:-$(date +%d/%m/%Y)}"
 
 python3 - "$TEMPLATE" "$FINAL_HTML" <<'PY'

@@ -286,7 +286,7 @@
 
 <h2>6. Comandos principais</h2>
 <pre># 1) Fork + clone
-git clone https://github.com/SEU_USUARIO/azure-voting-app-redis.git
+git clone {{GITHUB_FORK_URL}}.git
 cd azure-voting-app-redis
 
 # 2) Novo repositório com autoria do aluno
@@ -297,11 +297,11 @@ git add .
 git commit -m "Entrega da atividade - Azure Voting App (Unyleya)"
 
 # 3) Publicação no GitHub
-git remote add origin https://github.com/SEU_USUARIO/unyleya_projeto_cicd_alisson_queiroga.git
+git remote add origin {{GITHUB_REPO_URL}}.git
 git push -u origin main
 
 # 4) Integração com o Azure Repos
-git remote add azure https://dev.azure.com/SUA_ORG/Unyleya_Projeto_DevOps/_git/unyleya_projeto_cicd_alisson_queiroga
+git remote add azure {{AZURE_REPO_URL}}
 git push -u azure main</pre>
 
 <h2>7. Aplicação</h2>
