@@ -100,6 +100,29 @@ ENV/
 # mypy
 .mypy_cache/
 
-# Artefatos gerados da entrega
+# Artefatos gerados da entrega (o PDF final e versionado como evidencia)
 docs/entrega-final.html
 docs/links.env
+
+# Credenciais e segredos - nunca versionar
+# Use ~/.config/unyleya/credentials.env (fora do repositorio).
+# O "modelo" credentials.env.example contem um token real e tambem fica de fora.
+credentials.env
+credentials.env.example
+
+# IDEs e editores
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporarios e backups
+*.tmp
+*.bak
+*~
